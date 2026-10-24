@@ -1,0 +1,5 @@
+module	node_type	entity	level	状态	旧(成本,属性)	新(成本,属性)	sheet	row
+rune	rune_candidate	5510704	4	新增	""""""	"[[[], [[""global_atk"", 16]]]]"	符文配置	905
+rune	rune_candidate	5510705	5	新增	""""""	"[[[], [[""global_atk"", 20]]]]"	符文配置	906
+rune	rune_candidate	5510706	6	新增	""""""	"[[[], [[""global_atk"", 24]]]]"	符文配置	907
+rune	rune_candidate	5510707	7	新增	""""""	"[[[], [[""global_atk"", 28]]]]"	符文配置	908

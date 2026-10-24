@@ -26,6 +26,12 @@ outputs/2026-10-22-resource-closure/统一收支明细.tsv
 outputs/2026-10-22-resource-closure/统一逐日资源账.tsv
 outputs/2026-10-22-resource-closure/统一来源流水.tsv
 outputs/01a0bddf-f90c-7af2-a6cc-a7ef653175d8/sources/supp.xlsx
+outputs/2026-10-24-growth-line-nonr/来源流水.tsv
+outputs/2026-10-24-growth-line-nonr/统一收支明细.tsv
+outputs/2026-10-24-growth-line-nonr/统一逐日资源账.tsv
+outputs/2026-10-24-growth-line-nonr/v3_首版_5001路径/统一收支明细.tsv
+outputs/2026-10-24-growth-line-nonr/v3_首版_5001路径/统一逐日资源账.tsv
+outputs/2026-10-24-growth-line-nonr/模块抽取/social_misc/sources.tsv
 
 # ==== DreamGuard Knowledge MCP：只在本地接入，不入库 ====
 .mcp.json

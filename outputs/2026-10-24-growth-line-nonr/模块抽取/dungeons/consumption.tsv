@@ -1,0 +1,731 @@
+module	day	item_id	item_name	quantity	assumption	config_ref
+event_pve	1	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!3
+event_pve	1	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!3
+event_pve	2	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!3
+event_pve	2	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!3
+event_pve	3	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!4
+event_pve	3	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!4
+event_pve	4	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!4
+event_pve	4	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!4
+event_pve	5	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!5
+event_pve	5	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!5
+event_pve	6	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!6
+event_pve	6	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!6
+event_pve	7	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!6
+event_pve	7	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!6
+event_pve	8	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!7
+event_pve	8	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!7
+event_pve	9	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!7
+event_pve	9	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!7
+event_pve	10	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!7
+event_pve	10	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!7
+event_pve	11	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!7
+event_pve	11	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!7
+event_pve	12	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	12	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	13	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	13	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	14	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	14	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	15	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	15	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	16	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	16	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	17	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	17	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	18	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	18	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	19	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	19	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!8
+event_pve	20	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	20	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	21	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	21	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	22	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	22	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	23	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	23	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	24	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	24	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	25	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	25	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	26	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	26	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	27	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	27	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	28	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	28	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	29	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	29	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!9
+event_pve	30	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	30	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	31	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	31	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	32	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	32	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	33	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	33	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	34	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	34	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	35	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	35	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	36	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	36	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	37	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	37	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	38	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	38	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	39	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	39	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	40	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	40	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	41	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	41	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	42	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	42	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	43	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	43	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	44	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	44	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!10
+event_pve	45	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	45	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	46	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	46	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	47	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	47	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	48	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	48	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	49	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	49	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	50	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	50	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	51	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	51	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	52	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	52	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	53	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	53	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	54	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	54	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	55	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	55	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	56	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	56	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	57	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	57	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	58	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	58	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	59	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	59	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	60	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	60	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	61	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	61	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	62	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	62	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	63	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	63	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	64	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	64	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	65	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	65	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	66	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	66	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!11
+event_pve	67	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	67	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	68	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	68	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	69	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	69	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	70	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	70	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	71	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	71	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	72	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	72	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	73	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	73	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	74	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	74	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	75	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	75	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	76	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	76	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	77	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	77	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	78	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	78	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	79	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	79	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	80	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	80	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	81	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	81	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	82	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	82	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	83	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	83	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	84	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	84	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	85	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	85	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	86	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	86	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	87	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	87	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	88	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	88	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	89	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	89	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	90	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	90	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	91	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	91	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	92	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	92	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	93	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	93	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	94	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	94	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	95	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	95	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	96	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	96	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	97	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	97	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	98	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	98	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	99	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	99	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	100	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	100	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	101	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	101	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	102	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	102	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	103	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	103	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	104	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	104	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	105	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	105	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	106	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	106	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	107	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	107	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	108	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	108	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	109	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	109	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	110	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	110	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	111	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	111	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	112	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	112	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!12
+event_pve	113	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	113	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	114	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	114	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	115	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	115	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	116	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	116	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	117	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	117	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	118	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	118	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	119	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	119	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	120	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	120	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	121	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	121	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	122	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	122	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	123	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	123	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	124	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	124	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	125	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	125	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	126	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	126	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	127	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	127	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	128	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	128	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	129	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	129	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	130	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	130	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	131	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	131	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	132	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	132	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	133	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	133	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	134	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	134	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	135	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	135	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	136	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	136	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	137	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	137	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	138	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	138	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	139	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	139	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	140	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	140	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	141	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	141	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	142	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	142	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	143	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	143	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	144	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	144	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	145	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	145	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	146	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	146	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	147	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	147	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	148	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	148	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	149	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	149	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	150	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	150	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	151	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	151	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	152	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	152	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	153	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	153	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	154	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	154	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	155	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	155	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	156	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	156	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	157	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	157	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	158	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	158	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	159	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	159	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	160	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	160	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	161	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	161	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	162	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	162	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	163	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	163	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	164	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	164	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	165	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	165	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	166	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	166	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	167	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	167	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	168	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	168	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	169	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	169	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	170	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	170	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	171	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	171	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	172	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	172	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	173	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	173	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	174	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	174	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	175	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	175	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	176	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	176	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	177	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	177	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	178	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	178	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	179	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	179	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	180	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	180	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	181	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	181	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	182	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	182	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	183	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	183	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	184	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	184	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	185	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	185	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	186	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	186	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	187	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	187	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	188	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	188	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	189	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	189	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	190	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	190	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	191	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	191	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	192	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	192	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	193	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	193	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	194	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	194	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	195	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	195	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!13
+event_pve	196	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	196	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	197	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	197	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	198	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	198	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	199	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	199	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	200	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	200	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	201	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	201	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	202	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	202	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	203	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	203	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	204	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	204	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	205	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	205	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	206	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	206	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	207	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	207	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	208	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	208	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	209	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	209	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	210	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	210	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	211	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	211	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	212	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	212	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	213	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	213	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	214	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	214	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	215	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	215	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	216	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	216	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	217	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	217	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	218	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	218	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	219	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	219	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	220	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	220	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	221	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	221	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	222	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	222	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	223	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	223	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	224	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	224	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	225	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	225	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	226	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	226	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	227	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	227	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	228	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	228	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	229	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	229	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	230	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	230	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	231	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	231	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	232	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	232	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	233	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	233	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	234	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	234	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	235	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	235	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	236	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	236	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	237	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	237	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	238	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	238	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	239	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	239	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	240	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	240	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	241	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	241	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	242	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	242	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	243	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	243	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	244	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	244	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	245	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	245	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	246	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	246	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	247	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	247	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	248	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	248	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	249	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	249	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	250	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	250	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	251	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	251	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	252	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	252	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	253	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	253	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	254	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	254	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	255	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	255	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	256	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	256	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	257	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	257	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	258	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	258	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	259	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	259	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	260	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	260	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	261	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	261	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	262	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	262	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	263	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	263	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	264	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	264	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	265	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	265	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	266	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	266	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	267	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	267	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	268	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	268	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	269	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	269	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	270	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	270	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	271	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	271	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	272	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	272	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	273	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	273	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	274	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	274	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	275	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	275	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	276	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	276	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	277	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	277	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	278	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	278	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	279	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	279	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	280	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	280	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	281	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	281	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	282	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	282	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	283	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	283	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	284	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	284	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	285	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	285	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	286	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	286	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	287	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	287	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	288	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	288	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	289	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	289	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	290	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	290	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	291	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	291	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	292	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	292	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	293	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	293	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	294	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	294	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	295	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	295	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!14
+event_pve	296	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	296	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	297	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	297	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	298	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	298	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	299	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	299	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	300	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	300	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	301	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	301	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	302	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	302	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	303	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	303	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	304	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	304	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	305	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	305	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	306	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	306	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	307	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	307	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	308	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	308	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	309	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	309	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	310	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	310	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	311	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	311	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	312	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	312	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	313	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	313	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	314	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	314	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	315	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	315	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	316	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	316	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	317	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	317	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	318	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	318	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	319	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	319	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	320	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	320	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	321	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	321	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	322	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	322	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	323	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	323	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	324	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	324	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	325	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	325	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	326	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	326	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	327	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	327	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	328	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	328	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	329	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	329	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	330	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	330	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	331	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	331	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	332	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	332	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	333	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	333	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	334	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	334	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	335	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	335	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	336	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	336	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	337	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	337	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	338	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	338	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	339	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	339	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	340	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	340	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	341	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	341	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	342	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	342	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	343	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	343	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	344	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	344	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	345	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	345	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	346	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	346	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	347	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	347	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	348	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	348	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	349	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	349	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	350	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	350	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	351	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	351	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	352	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	352	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	353	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	353	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	354	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	354	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	355	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	355	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	356	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	356	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	357	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	357	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	358	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	358	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	359	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	359	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	360	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	360	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	361	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	361	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	362	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	362	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	363	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	363	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	364	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	364	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	365	28	巡航门票	3	队长每场消耗巡航门票1(cost [{28,1}])	Z_组队副本_event_pve_data.xml/副本信息!15
+event_pve	365	13	体力	60	每场体力20,与主线共用体力池	Z_组队副本_event_pve_data.xml/副本信息!15

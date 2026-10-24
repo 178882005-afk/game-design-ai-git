@@ -1,0 +1,14 @@
+unit_id	name	base_quality	old_level	old_quality	old_attr	old_row	new_level	new_quality	new_attr	new_row
+1420200	摇滚巨石	4					15	5	[{atk_rate,3000}]	32
+1320100	果冻少女	4					15	5	[{atk_rate,3000}]	43
+1310300	雷震子	4					15	5	[{atk_rate,3000}]	54
+1210600	忍者鲨手	4					15	5	[{atk_rate,3000}]	65
+1230400	甜心护士	4					15	5	[{energy_recover_rate,1000},{atk_rate,3000}]	73
+1110100	关羽	5					15	6	[{atk_rate,5000}]	81
+1210700	路人甲	4					15	5	[{atk_rate,3000}]	92
+1130100	东方宫主	5					15	6	[{atk_rate,5000}]	103
+1530100	镭射	5					15	6	[{atk_rate,5000}]	114
+1210300	亚瑟	5					15	6	[{hp_rate,4000},{atk_rate,5000}]	122
+1430700	蜘蛛女王	5					15	6	[{atk_rate,5000}]	130
+1140100	唐小僧	5					15	6	[{atk_rate,5000}]	138
+1140200	神灯王子	5					15	6	[{atk_rate,5000}]	146
