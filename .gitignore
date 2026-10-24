@@ -26,3 +26,10 @@ outputs/2026-10-22-resource-closure/统一收支明细.tsv
 outputs/2026-10-22-resource-closure/统一逐日资源账.tsv
 outputs/2026-10-22-resource-closure/统一来源流水.tsv
 outputs/01a0bddf-f90c-7af2-a6cc-a7ef653175d8/sources/supp.xlsx
+
+# ==== DreamGuard Knowledge MCP：只在本地接入，不入库 ====
+.mcp.json
+.claude/settings.local.json
+CLAUDE.local.md
+dreamguard_mcp_config.json
+docs/knowledge/
