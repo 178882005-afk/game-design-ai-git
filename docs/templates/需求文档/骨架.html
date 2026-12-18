@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>【活动/功能名】需求（第一稿，MM-DD）</title><style>
+*{box-sizing:border-box}body{margin:0;background:#eef1f6;color:#1f2430;font:15px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 20px 80px;background:#fff;min-height:100vh}
+h1{font-size:26px;margin:4px 0 12px;color:#123}h2{font-size:21px;margin:40px 0 12px;padding:8px 14px;background:linear-gradient(90deg,#1d4f91,#3b7bd1);color:#fff;border-radius:8px}
+h3{font-size:17px;margin:28px 0 10px;padding-left:10px;border-left:4px solid #3b7bd1;color:#1d4f91}
+p{margin:8px 0}code{background:#f1f3f8;border:1px solid #e1e5ee;border-radius:4px;padding:0 4px;font:12.5px Consolas,monospace;color:#7a2e8e;word-break:break-all}
+ul,ol{margin:6px 0 6px 4px;padding-left:22px}li{margin:3px 0}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;width:100%;font-size:14px}
+th{background:#f3f6fb;text-align:left;white-space:nowrap}th,td{border:1px solid #dde3ec;padding:7px 9px;vertical-align:top}
+tr:nth-child(even) td{background:#fbfcfe}
+.ths{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.th{margin:0;width:118px;text-align:center;font-size:11px;line-height:1.3;color:#556}
+.th img{width:118px;height:86px;object-fit:contain;cursor:zoom-in;border-radius:6px;border:1px solid #d6dbe5;
+background:repeating-conic-gradient(#e9ecf2 0 25%,#fff 0 50%) 0 0/14px 14px}
+.th i{color:#99a}
+.gallery{display:flex;flex-wrap:wrap;gap:18px;margin:12px 0 18px;padding:14px;background:#f6f8fc;border:1px dashed #b9c6db;border-radius:10px}
+.ui{margin:0;width:236px}.phone{width:236px;border-radius:18px;padding:6px;background:#1b1e27;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.ui.proto .phone{background:#2a6b4a}
+.phone img{display:block;width:100%;border-radius:13px;cursor:zoom-in}
+.ui.wide{width:480px}.ui.wide .phone{width:480px;border-radius:10px}
+.ui figcaption{margin-top:8px;font-size:13px;line-height:1.5}.ui figcaption b{display:block;color:#1d4f91}
+.ui.proto figcaption b{color:#22764d}.ui figcaption span{display:block;color:#8a93a3;font-size:11.5px;word-break:break-all}
+.ui figcaption em{display:block;font-style:normal;color:#444;margin-top:3px}
+.note{background:#fff8e6;border:1px solid #f1d58a;border-radius:8px;padding:10px 14px;margin:10px 0;font-size:14px}
+.toc{columns:2;column-gap:30px;font-size:14px;background:#f6f8fc;border-radius:8px;padding:10px 16px;margin:12px 0}
+.toc a{color:#1d4f91;text-decoration:none;display:block;break-inside:avoid}.toc a.l3{padding-left:16px;color:#4a6a95}
+.ov{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px;margin:10px 0 4px}
+.ov a{text-decoration:none;color:#334;font-size:12px;text-align:center;line-height:1.35}
+.ov img{width:100%;border-radius:8px;border:3px solid #1b1e27;display:block;margin-bottom:4px}
+.ov a.proto img{border-color:#2a6b4a}
+.lg{display:flex;gap:16px;font-size:12.5px;color:#556;margin:4px 0}.lg b{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px}
+#lb{position:fixed;inset:0;background:rgba(10,12,18,.88);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out;flex-direction:column}
+#lb img{max-width:94vw;max-height:88vh;background:repeating-conic-gradient(#555 0 25%,#666 0 50%) 0 0/16px 16px;border-radius:6px}
+#lb div{color:#ddd;margin-top:10px;font-size:13px}
+@media(max-width:640px){.wrap{padding:14px 10px}.toc{columns:1}.ui,.phone,.ui.wide,.ui.wide .phone{width:100%}.gallery{gap:12px}.ui{width:calc(50% - 6px)}}
+</style></head><body><div class="wrap">
+<!--
+  写法：图片一律写本地路径（img 的 src 填相对本文件的路径或绝对路径），构建脚本会压成 webp 内嵌，
+  同一路径只嵌一次。figcaption 里写 {size} 会被替换成原图像素（如 720x1800）。
+  构建：python docs/templates/需求文档/build_req_doc.py 源.html 输出.html
+  规范见 docs/rules/需求文档格式与插图.md
+-->
+<h1>【活动/功能名】需求（第一稿，MM-DD）</h1>
+<div class="note">怎么看：每一节开头先放要复用的<b>现有界面</b>（深色手机框），新做的界面放我做的<b>原型示意</b>（绿色手机框）；表格里引用的每张现有图都在格子里直接预览，点任意图片可放大。现有界面截图是用【版本 rXXXX】的【FairyGUI 源文件静态渲染 / 游戏内截图】，【有没有填数据】。</div>
+<div class="lg"><span><b style="background:#1b1e27"></b>现有界面</span><span><b style="background:#2a6b4a"></b>新做/改动后的原型示意</span></div>
+<div class="ov">
+  <a href="#s2"><img src="shots/现有界面A.png" alt="">现有界面 A</a>
+  <a href="#s2" class="proto"><img src="shots/原型A.png" alt="">新界面 A（原型）</a>
+</div>
+<div class="toc"><a class="l2" href="#s1">一、总表</a><a class="l2" href="#s2">二、【模块一】</a><a class="l3" href="#s3">2.1 【子模块】</a><a class="l2" href="#s8">三、已定和还要定的</a><a class="l2" href="#s9">四、取证说明</a></div>
+<p>本文给【美术/程序/QA】排期用：【一句话说明这份文档解决什么、读者拿它做什么】。路径约定：【图片路径相对哪个目录；表、主键在哪】。</p>
+
+<h2 id="s1">一、总表</h2>
+<div class="tw"><table><thead><tr><th>玩法/功能</th><th>复用的现有界面</th><th>美术工作</th><th>程序配合</th><th>配置表</th></tr></thead><tbody>
+<tr><td>【模块一】</td><td>【复制 XX 窗口】</td><td>【新画哪些】</td><td>【程序要做的】</td><td>【表·主键·字段】</td></tr>
+</tbody></table></div>
+<p><b>和原需求/你的梳理不一样的地方</b></p>
+<ol><li><b>【结论一句】</b>【原因和依据】</li></ol>
+
+<h2 id="s2">二、【模块一】</h2>
+<div class="gallery">
+  <figure class="ui reuse"><div class="phone"><img src="shots/现有界面A.png" alt=""></div><figcaption><b>现有：【界面名】</b><span>【窗口类 · FairyGUI 包】</span><em>【这张图要怎么改】</em></figcaption></figure>
+  <figure class="ui proto"><div class="phone"><img src="shots/原型A.png" alt=""></div><figcaption><b>新做示意：【界面名】（原型）</b><span>我做的原型，不是美术稿</span><em>【和最终方案的差别】</em></figcaption></figure>
+</div>
+<p><b>复用对象</b>：【窗口类 <code>XxxWindow</code>，预制体 <code>prefab/...</code>】。</p>
+<p><b>玩家看到什么</b>：【完整句子描述界面和交互】</p>
+<div class="tw"><table><thead><tr><th>资源/改动点</th><th>尺寸参考/配置字段</th><th>新做/沿用</th><th>参考现有图</th></tr></thead><tbody>
+<tr><td>【整屏底图】</td><td>{size}</td><td>新做</td><td><code>single/xxx/bg.png</code><div class="ths"><figure class="th"><img src="shots/bg.png" alt=""><figcaption>bg.png<br><i>{size}</i></figcaption></figure></div></td></tr>
+</tbody></table></div>
+<p><b>程序还要补的</b>：</p>
+<ul><li>【逐条】</li></ul>
+
+<h3 id="s3">2.1 【子模块】</h3>
+<p>【同上结构：gallery → 复用对象 → 玩家看到什么 → 表 → 程序配合】</p>
+
+<h2 id="s8">三、已定和还要定的</h2>
+<p><b>MM-DD 已定</b></p><ol><li>【】</li></ol>
+<p><b>还要定的</b>（【影不影响先开工】）</p><ol><li>【】</li></ol>
+
+<h2 id="s9">四、取证说明</h2>
+<ul><li>【结构、预制体、配置字段从哪个版本读的，读取日期】</li><li>【截图怎么来的，有没有填数据，是否进过游戏】</li><li>以下几点未核实：<ul><li>【】</li></ul></li></ul>
+</div><div id="lb"><img alt=""><div></div></div><script>
+/*__IMAGES__*/
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lt=lb.querySelector('div');
+document.addEventListener('click',e=>{const t=e.target;
+ if(t.tagName==='IMG'&&!t.closest('.ov')&&!t.closest('#lb')){li.src=t.src;const c=t.closest('figure');lt.textContent=c?c.innerText.replace(/\n/g,'  '):'';lb.style.display='flex'}
+ else if(t.closest('#lb')){lb.style.display='none'}});
+</script></body></html>
